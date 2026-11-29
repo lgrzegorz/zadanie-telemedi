@@ -3,6 +3,7 @@ import { env } from './config/env';
 
 export default defineConfig({
   testDir: './tests',
+  globalSetup: require.resolve('./config/check-env'),
   // Wspólne konto: testy w pliku lecą sekwencyjnie, żeby nie mnożyć sesji i rezerwacji.
   fullyParallel: false,
   workers: 1,
