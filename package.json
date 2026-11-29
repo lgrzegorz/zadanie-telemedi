@@ -1,0 +1,18 @@
+{
+  "name": "telemedi-qa-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "E2E (Playwright + TypeScript): umówienie konsultacji z receptą na platformie pacjenta Telemedi",
+  "scripts": {
+    "postinstall": "playwright install chromium",
+    "test": "playwright test",
+    "test:stable": "playwright test --grep-invert @known-bug",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "^22.10.0",
+    "dotenv": "^18.0.10"
+  }
+}
